@@ -4,12 +4,13 @@
 - Technical name: `odu_book`
 - Display name: `Book`
 - Summary: Interactive user documentation assembled from the `odu_*` modules.
-- Version: `19.0.1.5.0` (Odoo 19)
+- Version: `19.0.1.6.0` (Odoo 19)
 - Category: `Tools` · Author: `OduSphere` · License: `LGPL-3`
 - Flags: `application = True`, `installable = True`
 - `depends`: `["odu_base", "web"]` — the mandatory OduSphere governance core (`odu_base`) plus the web framework; no business apps (complies with the Incubator constraint).
 - External Python libs: none. The single import, `markupsafe`, ships with Odoo.
 - `data`: `views/odu_book_views.xml`.
+- Module icon: `static/description/icon.png` (128×128 PNG, open book on a teal tile) — shown by Apps and used as the `web_icon` of the root menu.
 - Assets (`web.assets_backend`): `static/src/book/book.scss`, `static/src/book/book.js`, `static/src/book/book.xml`, `static/src/admin/adminbook.js`, `static/src/changes/changes.js`, `static/src/changes/changes.xml`.
 
 ## Models & Fields
@@ -109,7 +110,7 @@
 - `ir.actions.client` `action_odu_book_admin`: name `Admin Guide`, `tag = "odu_book.admin"`.
 - `ir.actions.client` `action_odu_book_changes`: name `Changes`, `tag = "odu_book.changes"`.
 - Menu structure (root app + three children):
-  - `menu_odu_book_root`: name `Book`, root-level (no parent), `sequence = 5`, **no action** — acts as the app container.
+  - `menu_odu_book_root`: name `Book`, root-level (no parent), `sequence = 5`, `web_icon = "odu_book,static/description/icon.png"`, **no action** — acts as the app container.
   - `menu_odu_book_doc`: name `User Guide`, parent `menu_odu_book_root`, `sequence = 5`, action `action_odu_book`, no group restriction.
   - `menu_odu_book_admin`: name `Admin Guide`, parent `menu_odu_book_root`, `sequence = 7`, action `action_odu_book_admin`, **`groups="base.group_system"`**.
   - `menu_odu_book_changes`: name `Changes`, parent `menu_odu_book_root`, `sequence = 10`, action `action_odu_book_changes`, no group restriction.

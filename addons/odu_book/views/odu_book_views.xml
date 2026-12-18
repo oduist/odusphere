@@ -17,6 +17,7 @@
 
     <menuitem id="menu_odu_book_root"
               name="Book"
+              web_icon="odu_book,static/description/icon.png"
               sequence="5"/>
 
     <menuitem id="menu_odu_book_doc"

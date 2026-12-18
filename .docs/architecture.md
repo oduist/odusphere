@@ -48,7 +48,7 @@
 - `action_odu_book` (`ir.actions.client`, tag `odu_book.book`) ↔ OWL `BookApp` (template `odu_book.BookApp`, static `endpoint`).
 - `action_odu_book_admin` (`ir.actions.client`, tag `odu_book.admin`) ↔ OWL `AdminBookApp` (subclass of `BookApp`, `endpoint=/odu_book/admin`).
 - `action_odu_book_changes` (`ir.actions.client`, tag `odu_book.changes`) ↔ OWL `ChangesApp` (template `odu_book.ChangesApp`).
-- Menu `menu_odu_book_root` — "Book", root-level container, sequence 5 (no action).
+- Menu `menu_odu_book_root` — "Book", root-level container, sequence 5, `web_icon` `odu_book,static/description/icon.png` (no action).
   - `menu_odu_book_doc` — "User Guide", sequence 5 → `action_odu_book`.
   - `menu_odu_book_admin` — "Admin Guide", sequence 7 → `action_odu_book_admin`, `groups="base.group_system"`.
   - `menu_odu_book_changes` — "Changes", sequence 10 → `action_odu_book_changes`.
